@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/issue-135-fix-theme-toggle-flash-of-unst",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/issue-135-fix-theme-toggle-flash-of-unst": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/issue-135-fix-theme-toggle-flash-of-unst",
+    "origin"
+  ]
+}
